@@ -1,0 +1,10 @@
+com.logiccircuit
+com.logiccircuit.business.entities
+com.logiccircuit.business.services
+com.logiccircuit.data.dao
+com.logiccircuit.data.database
+com.logiccircuit.data.impl
+com.logiccircuit.ui
+com.logiccircuit.ui.commands
+com.logiccircuit.ui.components
+com.logiccircuit.ui.dialogs
